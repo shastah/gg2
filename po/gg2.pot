@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: http://www.gadu.gnu.pl/\n"
-"POT-Creation-Date: 2004-05-07 15:08+0200\n"
+"POT-Creation-Date: 2004-06-06 21:45+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -55,7 +55,7 @@ msgstr ""
 msgid "core : trying to unload not loaded plugin %s\n"
 msgstr ""
 
-#: lib/ggadu_support.c:104 src/plugins/docklet/dockapp/dockapp_plugin.c:127
+#: lib/ggadu_support.c:104 src/plugins/docklet/dockapp/dockapp_plugin.c:174
 #: src/plugins/remote/remote_plugin.c:302
 #, c-format
 msgid "Couldn't find pixmap file: %s"
@@ -108,19 +108,19 @@ msgstr ""
 msgid "New message from %s"
 msgstr ""
 
-#: src/plugins/GUI/gui_chat.c:532 src/plugins/GUI/gui_search.c:189
+#: src/plugins/GUI/gui_chat.c:537 src/plugins/GUI/gui_search.c:189
 msgid "_Close"
 msgstr ""
 
-#: src/plugins/GUI/gui_chat.c:742
+#: src/plugins/GUI/gui_chat.c:748
 msgid "_Send"
 msgstr ""
 
-#: src/plugins/GUI/gui_chat.c:836
+#: src/plugins/GUI/gui_chat.c:842
 msgid "Chat Window"
 msgstr ""
 
-#: src/plugins/GUI/gui_chat.c:1018
+#: src/plugins/GUI/gui_chat.c:1024
 #, c-format
 msgid ""
 "Error initializing spell checking: \n"
@@ -128,9 +128,9 @@ msgid ""
 "Try install appropriate language support with aspell"
 msgstr ""
 
-#: src/plugins/GUI/gui_chat.c:1229 src/plugins/GUI/gui_chat.c:1231
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2148
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2170
+#: src/plugins/GUI/gui_chat.c:1244 src/plugins/GUI/gui_chat.c:1246
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2151
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2173
 msgid "Me"
 msgstr ""
 
@@ -281,10 +281,9 @@ msgid "Dictionary"
 msgstr ""
 
 #: src/plugins/GUI/gui_preferences.c:757
-#: src/plugins/docklet/dockapp/dockapp_plugin.c:300
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1454
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1455
 #: src/plugins/tlen/tlen_plugin.c:846 src/plugins/xosd/plugin_xosd.c:407
-#: src/plugins/jabber/jabber_plugin.c:814
+#: src/plugins/jabber/jabber_plugin.c:818
 #: src/plugins/remote/remote_plugin.c:645 src/plugins/sms/sms_gui.c:173
 #: src/plugins/update/update_plugin.c:345
 msgid "Preferences"
@@ -397,7 +396,7 @@ msgstr ""
 msgid "Age"
 msgstr ""
 
-#: src/plugins/GUI/gui_search.c:124 src/plugins/tlen/tlen_plugin.c:910
+#: src/plugins/GUI/gui_search.c:124
 msgid "Add"
 msgstr ""
 
@@ -405,12 +404,12 @@ msgstr ""
 msgid "Search results"
 msgstr ""
 
-#: src/plugins/GUI/gui_dialogs.c:649
+#: src/plugins/GUI/gui_dialogs.c:659
 #: src/plugins/docklet/system-tray/docklet_plugin.c:332
 msgid "About"
 msgstr ""
 
-#: src/plugins/GUI/gui_dialogs.c:680
+#: src/plugins/GUI/gui_dialogs.c:690
 #, c-format
 msgid ""
 "<b>GNU Gadu %s</b>\n"
@@ -441,24 +440,12 @@ msgid ""
 "%s %s</i>"
 msgstr ""
 
-#: src/plugins/docklet/dockapp/dockapp_plugin.c:276
-msgid "Dockapp plugin configuration"
+#: src/plugins/docklet/dockapp/dockapp_plugin.c:403
+msgid "Docklet-dockapp2"
 msgstr ""
 
-#: src/plugins/docklet/dockapp/dockapp_plugin.c:280
-msgid "Visible"
-msgstr ""
-
-#: src/plugins/docklet/dockapp/dockapp_plugin.c:284
-msgid "Protocol"
-msgstr ""
-
-#: src/plugins/docklet/dockapp/dockapp_plugin.c:598
-msgid "WindowMaker Dockapp"
-msgstr ""
-
-#: src/plugins/docklet/dockapp/dockapp_plugin.c:615
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1527
+#: src/plugins/docklet/dockapp/dockapp_plugin.c:418
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1528
 #: src/plugins/xosd/plugin_xosd.c:517
 #, c-format
 msgid "Unable to read configuration file for plugin %s"
@@ -493,7 +480,7 @@ msgid "You have to enter your GG# and password first!"
 msgstr ""
 
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:309
-#: src/plugins/tlen/tlen_plugin.c:515 src/plugins/jabber/jabber_protocol.c:196
+#: src/plugins/tlen/tlen_plugin.c:515 src/plugins/jabber/jabber_protocol.c:218
 msgid "No users have been found!"
 msgstr ""
 
@@ -511,7 +498,7 @@ msgid "Program is about to leave"
 msgstr ""
 
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:771
-#: src/plugins/jabber/jabber_plugin.c:183
+#: src/plugins/jabber/jabber_plugin.c:182
 msgid "Are You sure You want to delete selected user(s)?"
 msgstr ""
 
@@ -520,374 +507,375 @@ msgid "Change contact informations"
 msgstr ""
 
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:809
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:822
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:823
 #: src/plugins/tlen/tlen_plugin.c:647 src/plugins/sms/sms_gui.c:88
 #: src/plugins/sms/sms_gui.c:106
 msgid "Nick"
 msgstr ""
 
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:810
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:823
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:824
 msgid "First Name"
 msgstr ""
 
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:811
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:824
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:825
 msgid "Last Name"
 msgstr ""
 
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:812
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:825
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:826
 msgid "Phone"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:820
-#: src/plugins/jabber/jabber_plugin.c:152 src/plugins/sms/sms_gui.c:101
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:821
+#: src/plugins/jabber/jabber_plugin.c:151 src/plugins/sms/sms_gui.c:101
 msgid "Add contact"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:835
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:836
 msgid "Gadu-gadu plugin configuration"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:851
-#: src/plugins/tlen/tlen_plugin.c:823 src/plugins/jabber/jabber_plugin.c:782
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:852
+#: src/plugins/tlen/tlen_plugin.c:823 src/plugins/jabber/jabber_plugin.c:786
 msgid "Password"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:853
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:854
 msgid "Server (optional)"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:856
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:857
 msgid ""
 "Proxy server (optional)\n"
 "[user:pass@]host.com[:80]"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:861
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:862
 msgid "Default reason"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:862
-#: src/plugins/tlen/tlen_plugin.c:825 src/plugins/jabber/jabber_plugin.c:784
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:863
+#: src/plugins/tlen/tlen_plugin.c:825 src/plugins/jabber/jabber_plugin.c:788
 msgid "Log chats to history file"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:864
-#: src/plugins/tlen/tlen_plugin.c:827 src/plugins/jabber/jabber_plugin.c:786
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:865
+#: src/plugins/tlen/tlen_plugin.c:827 src/plugins/jabber/jabber_plugin.c:790
 msgid "Autoconnect on startup"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:866
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:867
 #: src/plugins/tlen/tlen_plugin.c:829
 msgid "Autoconnect status"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:868
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:869
 msgid "Available only for friends"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:870
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:871
 msgid "Enable DCC"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:887
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:937
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:888
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:938
 msgid "Registration failed."
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:901
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:902
 #, c-format
 msgid ""
 "Registration process succeded: UIN: %s\n"
 "Settings have been updated."
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:907
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:908
 #, c-format
 msgid "Registration process succeded: UIN: %s"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:952
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:953
 #, c-format
 msgid ""
 "Registration failed:\n"
 "couldn't write token image to %s"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:967
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:968
 msgid "Register Gadu-Gadu account"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:969
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:970
 msgid ""
 "Registration code:\n"
 "(shown above)"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:971
-#: src/plugins/jabber/jabber_protocol.c:177
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:972
+#: src/plugins/jabber/jabber_protocol.c:199
 msgid "Email:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:972
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:973
 msgid "Password:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:974
-#: src/plugins/jabber/jabber_plugin.c:277
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:975
+#: src/plugins/jabber/jabber_plugin.c:276
 msgid "Update settings on success?"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:999
-#: src/plugins/tlen/tlen_plugin.c:775 src/plugins/jabber/jabber_plugin.c:746
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1000
+#: src/plugins/tlen/tlen_plugin.c:775 src/plugins/jabber/jabber_plugin.c:750
 msgid "You have to be connected to perform searching!"
-msgstr ""
-
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1004
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2241
-#: src/plugins/tlen/tlen_plugin.c:784 src/plugins/tlen/tlen_plugin.c:1228
-msgid "female"
 msgstr ""
 
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1005
 #: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2244
-#: src/plugins/tlen/tlen_plugin.c:785 src/plugins/tlen/tlen_plugin.c:1230
+#: src/plugins/tlen/tlen_plugin.c:784 src/plugins/tlen/tlen_plugin.c:1232
+msgid "female"
+msgstr ""
+
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1006
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2247
+#: src/plugins/tlen/tlen_plugin.c:785 src/plugins/tlen/tlen_plugin.c:1234
 msgid "male"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1007
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1008
 msgid "Gadu-Gadu search"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1008
-#: src/plugins/tlen/tlen_plugin.c:789 src/plugins/jabber/jabber_protocol.c:168
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1009
+#: src/plugins/tlen/tlen_plugin.c:789 src/plugins/jabber/jabber_protocol.c:190
 msgid "First name:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1009
-#: src/plugins/tlen/tlen_plugin.c:790 src/plugins/jabber/jabber_protocol.c:171
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1010
+#: src/plugins/tlen/tlen_plugin.c:790 src/plugins/jabber/jabber_protocol.c:193
 msgid "Last name:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1010
-#: src/plugins/tlen/tlen_plugin.c:791 src/plugins/jabber/jabber_protocol.c:174
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1011
+#: src/plugins/tlen/tlen_plugin.c:791 src/plugins/jabber/jabber_protocol.c:196
 msgid "Nick:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1011
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1012
 #: src/plugins/tlen/tlen_plugin.c:792
 msgid "City:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1012
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1013
 msgid "Birthyear:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1013
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1014
 #: src/plugins/tlen/tlen_plugin.c:793
 msgid "Gender:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1014
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1015
 msgid "GG#"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1015
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1016
 msgid "Search only for active users"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1139
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1140
 msgid "Userlist import failed!"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1154
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1155
 msgid "Userlist export failed!"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1158
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1159
 msgid "Userlist export succeeded!"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1173
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1174
 msgid "Userlist delete failed!"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1226
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1227
 msgid "File received succesful"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1328
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1329
 #, c-format
 msgid "%s (%d) wants to send You a file: %s (%d bytes)"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1347
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1348
 #, c-format
 msgid "File %s received succesful"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1349
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1350
 msgid "File sent succesful"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1363
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1371
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1364
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1372
 msgid "File refused"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1416
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1432
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1417
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1433
 msgid "You cannot send file to this person"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1437
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1438
 #, c-format
 msgid "Sending File to %s"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1442
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1443
 msgid "Select File :"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1453
-#: src/plugins/tlen/tlen_plugin.c:845 src/plugins/jabber/jabber_plugin.c:813
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1454
+#: src/plugins/tlen/tlen_plugin.c:845 src/plugins/jabber/jabber_plugin.c:817
 #: src/plugins/sms/sms_gui.c:172
 msgid "Add Contact"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1455
-#: src/plugins/tlen/tlen_plugin.c:847 src/plugins/jabber/jabber_plugin.c:815
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1456
+#: src/plugins/tlen/tlen_plugin.c:847 src/plugins/jabber/jabber_plugin.c:819
 msgid "Search for friends"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1457
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1458
 msgid "Import userlist"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1458
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1459
 msgid "Export userlist"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1459
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1460
 msgid "Delete userlist"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1461
-#: src/plugins/jabber/jabber_plugin.c:817
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1462
+#: src/plugins/jabber/jabber_plugin.c:821
 msgid "Register account"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1491
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1492
 msgid "Gadu-Gadu(c) protocol"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1544
-#: src/plugins/tlen/tlen_plugin.c:703 src/plugins/jabber/jabber_plugin.c:696
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1545
+#: src/plugins/tlen/tlen_plugin.c:703 src/plugins/jabber/jabber_plugin.c:700
 msgid "Available"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1550
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1551
 msgid "Available with description"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1556
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1557
 msgid "Busy"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1562
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1563
 msgid "Busy with description"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1568
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1569
 #: src/plugins/tlen/tlen_plugin.c:733
 msgid "Invisible"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1574
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1575
 msgid "Invisible with description"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1580
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1581
 msgid "Offline"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1586
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1587
 msgid "Offline with description"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1592
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1593
 msgid "Blocked"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1646
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1647
 msgid "no reason"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1667
-#: src/plugins/tlen/tlen_plugin.c:906 src/plugins/jabber/jabber_plugin.c:290
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1668
+#: src/plugins/tlen/tlen_plugin.c:906 src/plugins/jabber/jabber_plugin.c:289
 msgid "Chat"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1669
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1670
 msgid "Send File"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1670
-#: src/plugins/jabber/jabber_plugin.c:291 src/plugins/sms/sms_gui.c:230
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1673
+#: src/plugins/tlen/tlen_plugin.c:907 src/plugins/jabber/jabber_plugin.c:290
+msgid "View History"
+msgstr ""
+
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1675
+#: src/plugins/jabber/jabber_plugin.c:303 src/plugins/sms/sms_gui.c:230
 msgid "Edit"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1671
-#: src/plugins/tlen/tlen_plugin.c:911 src/plugins/jabber/jabber_plugin.c:292
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1676
+#: src/plugins/tlen/tlen_plugin.c:914 src/plugins/jabber/jabber_plugin.c:304
 #: src/plugins/sms/sms_gui.c:231
 msgid "Remove"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1672
-#: src/plugins/jabber/jabber_plugin.c:293 src/plugins/sms/sms_gui.c:232
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1678
+#: src/plugins/tlen/tlen_plugin.c:915 src/plugins/jabber/jabber_plugin.c:306
+#: src/plugins/sms/sms_gui.c:232
 msgid "Add New"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1675
-#: src/plugins/tlen/tlen_plugin.c:907 src/plugins/jabber/jabber_plugin.c:303
-msgid "View History"
-msgstr ""
-
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1698
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1701
 msgid "Unable to create file"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1936
-#: src/plugins/tlen/tlen_plugin.c:974 src/plugins/jabber/jabber_plugin.c:421
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1939
+#: src/plugins/tlen/tlen_plugin.c:978 src/plugins/jabber/jabber_plugin.c:425
 msgid "Enter status description"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1938
-#: src/plugins/jabber/jabber_plugin.c:424
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1941
+#: src/plugins/jabber/jabber_plugin.c:428
 msgid "Description:"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1957
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:1960
 msgid "Unable to change status"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2139
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2165
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2142
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2168
 msgid "Unable to send message"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2264
-#: src/plugins/tlen/tlen_plugin.c:1245
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2267
+#: src/plugins/tlen/tlen_plugin.c:1249
 msgid "Error! Cannot perform search!"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2341
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2344
 msgid "You have to fill in all fields"
 msgstr ""
 
-#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2404
+#: src/plugins/gadu_gadu/gadu_gadu_plugin.c:2407
 msgid "I still cannot open contacts files! Exiting..."
 msgstr ""
 
@@ -923,7 +911,7 @@ msgstr ""
 msgid "Group"
 msgstr ""
 
-#: src/plugins/tlen/tlen_plugin.c:709 src/plugins/jabber/jabber_plugin.c:706
+#: src/plugins/tlen/tlen_plugin.c:709 src/plugins/jabber/jabber_plugin.c:710
 msgid "Away"
 msgstr ""
 
@@ -935,15 +923,15 @@ msgstr ""
 msgid "Very busy"
 msgstr ""
 
-#: src/plugins/tlen/tlen_plugin.c:727 src/plugins/jabber/jabber_plugin.c:716
+#: src/plugins/tlen/tlen_plugin.c:727 src/plugins/jabber/jabber_plugin.c:720
 msgid "DND"
 msgstr ""
 
-#: src/plugins/tlen/tlen_plugin.c:739 src/plugins/jabber/jabber_plugin.c:721
+#: src/plugins/tlen/tlen_plugin.c:739 src/plugins/jabber/jabber_plugin.c:725
 msgid "Unavailable"
 msgstr ""
 
-#: src/plugins/tlen/tlen_plugin.c:745 src/plugins/jabber/jabber_plugin.c:726
+#: src/plugins/tlen/tlen_plugin.c:745 src/plugins/jabber/jabber_plugin.c:730
 msgid "Set description ..."
 msgstr ""
 
@@ -963,16 +951,12 @@ msgstr ""
 msgid "Tlen login"
 msgstr ""
 
-#: src/plugins/tlen/tlen_plugin.c:909
-msgid "List"
-msgstr ""
-
-#: src/plugins/tlen/tlen_plugin.c:976
+#: src/plugins/tlen/tlen_plugin.c:980
 msgid "Description"
 msgstr ""
 
-#: src/plugins/tlen/tlen_plugin.c:1161 src/plugins/tlen/tlen_plugin.c:1174
-#: src/plugins/jabber/jabber_plugin.c:457
+#: src/plugins/tlen/tlen_plugin.c:1165 src/plugins/tlen/tlen_plugin.c:1178
+#: src/plugins/jabber/jabber_plugin.c:461
 #, c-format
 msgid ""
 "\n"
@@ -1028,109 +1012,109 @@ msgstr ""
 msgid "On Screen Display"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:153
-#: src/plugins/jabber/jabber_plugin.c:172
+#: src/plugins/jabber/jabber_plugin.c:152
+#: src/plugins/jabber/jabber_plugin.c:171
 msgid "Jabber ID (jid)"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:154
-#: src/plugins/jabber/jabber_plugin.c:173
+#: src/plugins/jabber/jabber_plugin.c:153
+#: src/plugins/jabber/jabber_plugin.c:172
 msgid "Nickname"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:155
-#: src/plugins/jabber/jabber_plugin.c:298
+#: src/plugins/jabber/jabber_plugin.c:154
+#: src/plugins/jabber/jabber_plugin.c:296
 msgid "Request authorization from"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:170 src/plugins/sms/sms_gui.c:82
+#: src/plugins/jabber/jabber_plugin.c:169 src/plugins/sms/sms_gui.c:82
 msgid "Edit contact"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:272
+#: src/plugins/jabber/jabber_plugin.c:271
 msgid "Register Jabber account"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:274
+#: src/plugins/jabber/jabber_plugin.c:273
 msgid "Server : "
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:275
+#: src/plugins/jabber/jabber_plugin.c:274
 msgid "Username : "
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:276
+#: src/plugins/jabber/jabber_plugin.c:275
 msgid "Password : "
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:295
+#: src/plugins/jabber/jabber_plugin.c:293
 msgid "Authorization"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:296
+#: src/plugins/jabber/jabber_plugin.c:294
 msgid "Send authorization to"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:300
+#: src/plugins/jabber/jabber_plugin.c:299
 msgid "Remove authorization"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:391
+#: src/plugins/jabber/jabber_plugin.c:395
 msgid "Invalid data passed, try again"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:603
-#: src/plugins/jabber/jabber_plugin.c:666
+#: src/plugins/jabber/jabber_plugin.c:607
+#: src/plugins/jabber/jabber_plugin.c:670
 msgid "Can't perform search!"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:701
+#: src/plugins/jabber/jabber_plugin.c:705
 msgid "Free for chat"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:711
+#: src/plugins/jabber/jabber_plugin.c:715
 msgid "eXtended Away"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:731
+#: src/plugins/jabber/jabber_plugin.c:735
 msgid "Error"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:767
+#: src/plugins/jabber/jabber_plugin.c:771
 msgid "Jabber search: server"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:769
+#: src/plugins/jabber/jabber_plugin.c:773
 msgid "Server:"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:779
+#: src/plugins/jabber/jabber_plugin.c:783
 msgid "Jabber plugin configuration"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:780
+#: src/plugins/jabber/jabber_plugin.c:784
 msgid "Jabber ID"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:791
+#: src/plugins/jabber/jabber_plugin.c:795
 msgid "Use SSL"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:795
+#: src/plugins/jabber/jabber_plugin.c:799
 msgid "Resource"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:798
+#: src/plugins/jabber/jabber_plugin.c:802
 msgid ""
 "Server\n"
 "(optional)"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:869
+#: src/plugins/jabber/jabber_plugin.c:873
 msgid "Jabber protocol"
 msgstr ""
 
-#: src/plugins/jabber/jabber_plugin.c:891
+#: src/plugins/jabber/jabber_plugin.c:894
 msgid "Unable to read configuration file for plugin jabber"
 msgstr ""
 
@@ -1138,23 +1122,23 @@ msgstr ""
 msgid "Jabber disconnected"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:41
+#: src/plugins/jabber/jabber_cb.c:40
 msgid "Connection to the Jabber server timed out"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:43
+#: src/plugins/jabber/jabber_cb.c:42
 msgid "Connection hung up"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:45
+#: src/plugins/jabber/jabber_cb.c:44
 msgid "Generic error somewhere in the transport layer"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:47
+#: src/plugins/jabber/jabber_cb.c:46
 msgid "An unknown Jabber error"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:76
+#: src/plugins/jabber/jabber_cb.c:75
 #, c-format
 msgid ""
 "Account:\n"
@@ -1162,61 +1146,57 @@ msgid ""
 "created"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:121 src/plugins/jabber/jabber_cb.c:160
+#: src/plugins/jabber/jabber_cb.c:152
 msgid "Jabber authentication failed"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:186
+#: src/plugins/jabber/jabber_cb.c:183
 msgid "Subscription request confirmation"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:187
+#: src/plugins/jabber/jabber_cb.c:184
 #, c-format
 msgid ""
 "Person : %s\n"
 "wants to subscribe your presence"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:196
+#: src/plugins/jabber/jabber_cb.c:193
 #, c-format
 msgid ""
 "From %s\n"
 "You are now authorized"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:202
+#: src/plugins/jabber/jabber_cb.c:199
 #, c-format
 msgid ""
 "From %s\n"
 "Your authorization has been removed!"
 msgstr ""
 
-#: src/plugins/jabber/jabber_cb.c:379
+#: src/plugins/jabber/jabber_cb.c:377
 #, c-format
 msgid "Error: %s (code %s)"
 msgstr ""
 
-#: src/plugins/jabber/jabber_login.c:106 src/plugins/jabber/jabber_login.c:120
+#: src/plugins/jabber/jabber_login.c:105 src/plugins/jabber/jabber_login.c:119
 msgid "Invalid jid!"
 msgstr ""
 
-#: src/plugins/jabber/jabber_login.c:154
+#: src/plugins/jabber/jabber_login.c:153
 msgid "SSL not supported by loudmouth"
 msgstr ""
 
-#: src/plugins/jabber/jabber_login.c:203
-msgid "Connection failed"
-msgstr ""
-
-#: src/plugins/jabber/jabber_protocol.c:54
+#: src/plugins/jabber/jabber_protocol.c:55
 msgid "Roster list updated"
 msgstr ""
 
-#: src/plugins/jabber/jabber_protocol.c:68
+#: src/plugins/jabber/jabber_protocol.c:69
 msgid "Contact removed from roster"
 msgstr ""
 
-#: src/plugins/jabber/jabber_protocol.c:155
+#: src/plugins/jabber/jabber_protocol.c:177
 msgid "Jabber search: form"
 msgstr ""
 
@@ -1264,11 +1244,11 @@ msgstr ""
 msgid "Please enter token"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:470 src/plugins/sms/sms_core.c:883
+#: src/plugins/sms/sms_core.c:470 src/plugins/sms/sms_core.c:886
 msgid "Cannot connect!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:503 src/plugins/sms/sms_core.c:842
+#: src/plugins/sms/sms_core.c:503 src/plugins/sms/sms_core.c:845
 msgid "SMS has been sent"
 msgstr ""
 
@@ -1280,11 +1260,11 @@ msgstr ""
 msgid "Bad token entered!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:512 src/plugins/sms/sms_core.c:877
+#: src/plugins/sms/sms_core.c:512 src/plugins/sms/sms_core.c:880
 msgid "Daily limit exceeded!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:515 src/plugins/sms/sms_core.c:880
+#: src/plugins/sms/sms_core.c:515 src/plugins/sms/sms_core.c:883
 msgid "Gateway error!"
 msgstr ""
 
@@ -1296,68 +1276,68 @@ msgstr ""
 msgid "Invalid number"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:763
+#: src/plugins/sms/sms_core.c:766
 msgid "Specify recipient number!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:769
+#: src/plugins/sms/sms_core.c:772
 msgid "Specify sender name!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:775
+#: src/plugins/sms/sms_core.c:778
 msgid "Message is empty!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:814
+#: src/plugins/sms/sms_core.c:817
 msgid "Empty Era login!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:820
+#: src/plugins/sms/sms_core.c:823
 msgid "Empty Era password!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:829
+#: src/plugins/sms/sms_core.c:832
 msgid "Invalid number!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:845
+#: src/plugins/sms/sms_core.c:848
 #, c-format
 msgid "SMS has been sent. Left: %d"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:853
+#: src/plugins/sms/sms_core.c:856
 msgid "SMS not delivered!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:856
+#: src/plugins/sms/sms_core.c:859
 msgid "Unauthorized!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:859
+#: src/plugins/sms/sms_core.c:862
 msgid "Access denied!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:862
+#: src/plugins/sms/sms_core.c:865
 msgid "Syntax error!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:865
+#: src/plugins/sms/sms_core.c:868
 msgid "Invalid recipient!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:868
+#: src/plugins/sms/sms_core.c:871
 msgid "Message too long!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:871
+#: src/plugins/sms/sms_core.c:874
 msgid "Error while reading token!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:874
+#: src/plugins/sms/sms_core.c:877
 msgid "Cannot write token image to file!"
 msgstr ""
 
-#: src/plugins/sms/sms_core.c:888
+#: src/plugins/sms/sms_core.c:891
 msgid "Unknown error!"
 msgstr ""
 
