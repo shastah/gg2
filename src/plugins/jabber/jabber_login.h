@@ -1,4 +1,4 @@
-/* $Id: jabber_login.h,v 1.9 2004/12/20 09:15:20 krzyzak Exp $ */
+/* $Id: jabber_login.h,v 1.10 2004/12/22 15:56:29 krzyzak Exp $ */
 
 /* 
  * Jabber plugin for GNU Gadu 2 
@@ -24,8 +24,6 @@
 #define GGADU_JABBER_LOGIN_H 1
 
 #include "jabber_plugin.h"
-
-/*void jabber_login(enum states status);*/
 
 gpointer jabber_login_connect(gpointer status);
 
