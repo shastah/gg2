@@ -1,4 +1,4 @@
-/* $Id: plugin_sound_external.h,v 1.3 2004/01/28 23:41:49 shaster Exp $ */
+/* $Id: plugin_sound_external.h,v 1.4 2004/08/02 00:09:11 krzyzak Exp $ */
 
 /* 
  * sound-external plugin for GNU Gadu 2 
@@ -20,7 +20,12 @@
  * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA 
  */
 
+#ifndef GGADU_SOUND_EXTERNAL_H
+#define GGADU_SOUND_EXTERNAL_H 1
+
 enum
 {
     GGADU_SE_CONFIG_PLAYER
 };
+
+#endif

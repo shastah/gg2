@@ -1,4 +1,4 @@
-/* $Id: my_plugin.c,v 1.11 2004/08/01 22:31:43 krzyzak Exp $ */
+/* $Id: my_plugin.c,v 1.12 2004/08/02 00:09:08 krzyzak Exp $ */
 
 /* 
  * Example: plugin code for GNU Gadu 2 
@@ -63,7 +63,7 @@ gpointer se_preferences(gpointer user_data)
 	
     print_debug("%s: Preferences\n", "My Plugin");
 
-    ggadu_dialog_add_entry(dialog, GGADU_SE_CONFIG_PLAYER, _("Player program name"), VAR_STR, config_var_get(handler, "player"), VAR_FLAG_NONE);
+    ggadu_dialog_add_entry(dialog, GGADU_SE_CONFIG_PLAYER, _("Player program name"), VAR_STR, ggadu_config_var_get(handler, "player"), VAR_FLAG_NONE);
 
     signal_emit(GGadu_PLUGIN_NAME, "gui show dialog", dialog, "main-gui");
 
