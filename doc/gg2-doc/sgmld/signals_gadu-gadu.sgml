@@ -69,6 +69,11 @@
     <entry>Zwraca aktualny stan użytkownika. Zwrócony stan jest typu
     <type>gint</type>.</entry>
   </row>
+  <row>
+    <entry><computeroutput>send file</computeroutput></entry>
+    <entry><xref linkend="GGaduDialog"/> *</entry>
+    <entry>Wysyła plik.</entry>
+  </row>
 </tbody>
 
 </tgroup>
